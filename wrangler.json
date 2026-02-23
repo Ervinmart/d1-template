@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "d1-template",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "61cee24b-bfb3-432d-8e97-ef1bd75b6d5c",
+			"database_name": "trueclaim-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
